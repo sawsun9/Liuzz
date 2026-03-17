@@ -1,0 +1,38 @@
+# LLM4Vis
+Code for Our EMNLP (Industry) 2023 paper "LLM4Vis: Explainable Visualization Recommendation using ChatGPT"
+
+
+### Run in-context learning for visualization recommendation.
+
+Unzip the dataset file example2_nodiscrization_3.csv.zip.
+
+Set an api-key of OpenAI API in the utils file.
+```shell
+openai.api_key = ""
+openai.api_base = "" 
+```
+Since we have prepared all the relevant files, you can directly run the following command.
+```shell
+python final_run.py
+```
+Check our result log file (result_file.log) in the output directory.
+
+
+### Run to get relevant files.
+
+Run the following command to get summary file
+```shell
+python feature_summary.py
+```
+
+Run the following command to get demonstration file, including the code for explanation generation bootstrapping.
+```shell
+python demo_prepare.py
+```
+
+Run the following command to get similarity file
+```shell
+python similarity.py
+```
+
+

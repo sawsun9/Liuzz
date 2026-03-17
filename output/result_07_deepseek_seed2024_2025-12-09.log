@@ -1,0 +1,411 @@
+自动加载最新文件：output\final_summary_save_dict_2024_deepseek_2024_2025-12-05.json
+Loading Summary: output\final_summary_save_dict_2024_deepseek_2024_2025-12-05.json
+Loading Demo Use: output\final_dip_hint_2024_deepseek_2024_2025-12-06_use.json
+Loading Sim Dict: ./output/final_sim_dict_rag_alpha07_2024_deepseek_2024_2025-12-09.json
+正在进行强制平衡采样...
+[data_prepare_split] 采样完成。
+ - 测试集(Test): 100 条 | 分布: {'scatter': 25, 'line': 25, 'box': 25, 'bar': 25}
+ - 检索集(Demo): 60 条 | 分布: {'box': 15, 'bar': 15, 'line': 15, 'scatter': 15}
+最终使用的特征数量: 200
+正在构建 Prompts...
+发送请求数: 100
+FID: Diksha_Gabha:1794 | GT: scatter | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.8, 'box plot': 0.1}
+Current Confusion Matrix: [[0, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+Running Hit Ratio: 0/1 = 0.0000
+
+FID: qw246:180 | GT: line | Pred: {'line chart': 0.1, 'scatter plot': 0.6, 'bar chart': 0.0, 'box plot': 0.3}
+Current Confusion Matrix: [[0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+Running Hit Ratio: 0/2 = 0.0000
+
+FID: amper:10740 | GT: scatter | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[0, 1, 0, 0], [1, 0, 1, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+Running Hit Ratio: 1/3 = 0.3333
+
+FID: jim.robinson:3795 | GT: line | Pred: {'line chart': 0.6, 'scatter plot': 0.1, 'bar chart': 0.2, 'box plot': 0.1}
+Current Confusion Matrix: [[1, 1, 0, 0], [1, 0, 1, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+Running Hit Ratio: 2/4 = 0.5000
+
+FID: gg2607:44 | GT: box | Pred: {'line chart': 0.0, 'scatter plot': 0.1, 'bar chart': 0.8, 'box plot': 0.1}
+Current Confusion Matrix: [[1, 1, 0, 0], [1, 0, 1, 0], [0, 0, 0, 0], [0, 0, 1, 0]]
+Running Hit Ratio: 3/5 = 0.6000
+
+FID: IrinaOgurtova:1 | GT: line | Pred: {'line chart': 0.1, 'scatter plot': 0.4, 'bar chart': 0.1, 'box plot': 0.4}
+Current Confusion Matrix: [[1, 1, 0, 1], [1, 0, 1, 0], [0, 0, 0, 0], [0, 0, 1, 0]]
+Running Hit Ratio: 3/6 = 0.5000
+
+FID: northbeach:40943 | GT: bar | Pred: {'line chart': 0.3, 'scatter plot': 0.5, 'bar chart': 0.15, 'box plot': 0.05}
+Current Confusion Matrix: [[1, 1, 0, 1], [1, 0, 1, 0], [0, 1, 0, 0], [0, 0, 1, 0]]
+Running Hit Ratio: 3/7 = 0.4286
+
+FID: wangyangcharles:4005 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.7, 'box plot': 0.2}
+Current Confusion Matrix: [[1, 1, 0, 1], [1, 0, 1, 0], [0, 1, 1, 0], [0, 0, 1, 0]]
+Running Hit Ratio: 4/8 = 0.5000
+
+FID: liyigao:4 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.3, 'bar chart': 0.05, 'box plot': 0.6}
+Current Confusion Matrix: [[1, 1, 0, 1], [1, 0, 1, 0], [0, 1, 1, 0], [0, 0, 1, 1]]
+Running Hit Ratio: 5/9 = 0.5556
+
+FID: mpgentleman:4777 | GT: line | Pred: {'line chart': 0.6, 'scatter plot': 0.3, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[2, 1, 0, 1], [1, 0, 1, 0], [0, 1, 1, 0], [0, 0, 1, 1]]
+Running Hit Ratio: 6/10 = 0.6000
+
+FID: npeaks:2 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.25, 'bar chart': 0.05, 'box plot': 0.65}
+Current Confusion Matrix: [[2, 1, 0, 1], [1, 0, 1, 0], [0, 1, 1, 0], [0, 0, 1, 2]]
+Running Hit Ratio: 7/11 = 0.6364
+
+FID: hzclinger:6 | GT: box | Pred: {'line chart': 0.0, 'scatter plot': 0.1, 'bar chart': 0.1, 'box plot': 0.8}
+Current Confusion Matrix: [[2, 1, 0, 1], [1, 0, 1, 0], [0, 1, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 8/12 = 0.6667
+
+FID: northbeach:74003 | GT: bar | Pred: {'line chart': 0.1, 'scatter plot': 0.6, 'bar chart': 0.2, 'box plot': 0.1}
+Current Confusion Matrix: [[2, 1, 0, 1], [1, 0, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 9/13 = 0.6923
+
+FID: devs_xorlabs:1 | GT: scatter | Pred: {'line chart': 0.2, 'scatter plot': 0.7, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[2, 1, 0, 1], [1, 1, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 10/14 = 0.7143
+
+FID: it_dcm:40490 | GT: line | Pred: {'line chart': 0.1, 'scatter plot': 0.6, 'bar chart': 0.0, 'box plot': 0.3}
+Current Confusion Matrix: [[2, 2, 0, 1], [1, 1, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 10/15 = 0.6667
+
+FID: adnabu.com:288068 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[3, 2, 0, 1], [1, 1, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 11/16 = 0.6875
+
+FID: adnabu.com:114831 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[4, 2, 0, 1], [1, 1, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 12/17 = 0.7059
+
+FID: adnabu.com:208708 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[5, 2, 0, 1], [1, 1, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 13/18 = 0.7222
+
+FID: adnabu.com:12554 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[6, 2, 0, 1], [1, 1, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 14/19 = 0.7368
+
+FID: onilpereyra:1670 | GT: scatter | Pred: {'line chart': 0.3, 'scatter plot': 0.5, 'bar chart': 0.15, 'box plot': 0.05}
+Current Confusion Matrix: [[6, 2, 0, 1], [1, 2, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 15/20 = 0.7500
+
+FID: Scochran:43577 | GT: line | Pred: {'line chart': 0.6, 'scatter plot': 0.3, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[7, 2, 0, 1], [1, 2, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 16/21 = 0.7619
+
+FID: stefancoe:10 | GT: scatter | Pred: {'line chart': 0.05, 'scatter plot': 0.6, 'bar chart': 0.05, 'box plot': 0.3}
+Current Confusion Matrix: [[7, 2, 0, 1], [1, 3, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 17/22 = 0.7727
+
+FID: kbbaumer-su:40 | GT: line | Pred: {'line chart': 0.5, 'scatter plot': 0.3, 'bar chart': 0.0, 'box plot': 0.2}
+Current Confusion Matrix: [[8, 2, 0, 1], [1, 3, 1, 0], [0, 2, 1, 0], [0, 0, 1, 3]]
+Running Hit Ratio: 18/23 = 0.7826
+
+FID: avasquez:1 | GT: box | Pred: {'line chart': 0.1, 'scatter plot': 0.7, 'bar chart': 0.0, 'box plot': 0.2}
+Current Confusion Matrix: [[8, 2, 0, 1], [1, 3, 1, 0], [0, 2, 1, 0], [0, 1, 1, 3]]
+Running Hit Ratio: 19/24 = 0.7917
+
+FID: wilkins.britt143:5 | GT: box | Pred: {'line chart': 0.0, 'scatter plot': 0.1, 'bar chart': 0.3, 'box plot': 0.6}
+Current Confusion Matrix: [[8, 2, 0, 1], [1, 3, 1, 0], [0, 2, 1, 0], [0, 1, 1, 4]]
+Running Hit Ratio: 20/25 = 0.8000
+
+FID: madison.gregg:113 | GT: scatter | Pred: {'line chart': 0.2, 'scatter plot': 0.4, 'bar chart': 0.0, 'box plot': 0.4}
+Current Confusion Matrix: [[8, 2, 0, 1], [1, 3, 1, 1], [0, 2, 1, 0], [0, 1, 1, 4]]
+Running Hit Ratio: 21/26 = 0.8077
+
+FID: gamecircus:185140 | GT: box | Pred: {'line chart': 0.1, 'scatter plot': 0.0, 'bar chart': 0.1, 'box plot': 0.8}
+Current Confusion Matrix: [[8, 2, 0, 1], [1, 3, 1, 1], [0, 2, 1, 0], [0, 1, 1, 5]]
+Running Hit Ratio: 22/27 = 0.8148
+
+FID: adnabu.com:235688 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.0}
+Current Confusion Matrix: [[9, 2, 0, 1], [1, 3, 1, 1], [0, 2, 1, 0], [0, 1, 1, 5]]
+Running Hit Ratio: 23/28 = 0.8214
+
+FID: claycronlund:2 | GT: bar | Pred: {'line chart': 0.25, 'scatter plot': 0.25, 'bar chart': 0.25, 'box plot': 0.25}
+Current Confusion Matrix: [[9, 2, 0, 1], [1, 3, 1, 1], [0, 2, 1, 1], [0, 1, 1, 5]]
+Running Hit Ratio: 24/29 = 0.8276
+
+FID: adnabu.com:360648 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[10, 2, 0, 1], [1, 3, 1, 1], [0, 2, 1, 1], [0, 1, 1, 5]]
+Running Hit Ratio: 25/30 = 0.8333
+
+FID: gamecircus:215992 | GT: box | Pred: {'line chart': 0.1, 'scatter plot': 0.2, 'bar chart': 0.6, 'box plot': 0.1}
+Current Confusion Matrix: [[10, 2, 0, 1], [1, 3, 1, 1], [0, 2, 1, 1], [0, 1, 2, 5]]
+Running Hit Ratio: 25/31 = 0.8065
+
+FID: adnabu.com:149104 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.0}
+Current Confusion Matrix: [[11, 2, 0, 1], [1, 3, 1, 1], [0, 2, 1, 1], [0, 1, 2, 5]]
+Running Hit Ratio: 26/32 = 0.8125
+
+FID: bronsolo:4952 | GT: scatter | Pred: {'line chart': 0.1, 'scatter plot': 0.1, 'bar chart': 0.7, 'box plot': 0.1}
+Current Confusion Matrix: [[11, 2, 0, 1], [1, 3, 2, 1], [0, 2, 1, 1], [0, 1, 2, 5]]
+Running Hit Ratio: 26/33 = 0.7879
+
+FID: ahowland:1674 | GT: box | Pred: {'line chart': 0.1, 'scatter plot': 0.7, 'bar chart': 0.0, 'box plot': 0.2}
+Current Confusion Matrix: [[11, 2, 0, 1], [1, 3, 2, 1], [0, 2, 1, 1], [0, 2, 2, 5]]
+Running Hit Ratio: 27/34 = 0.7941
+
+FID: pablo.cerdeira:7876 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.8, 'box plot': 0.1}
+Current Confusion Matrix: [[11, 2, 0, 1], [1, 3, 2, 1], [0, 2, 2, 1], [0, 2, 2, 5]]
+Running Hit Ratio: 28/35 = 0.8000
+
+FID: northbeach:50738 | GT: bar | Pred: {'line chart': 0.3, 'scatter plot': 0.5, 'bar chart': 0.15, 'box plot': 0.05}
+Current Confusion Matrix: [[11, 2, 0, 1], [1, 3, 2, 1], [0, 3, 2, 1], [0, 2, 2, 5]]
+Running Hit Ratio: 28/36 = 0.7778
+
+FID: tallidea:12939 | GT: line | Pred: {'line chart': 0.6, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.1}
+Current Confusion Matrix: [[12, 2, 0, 1], [1, 3, 2, 1], [0, 3, 2, 1], [0, 2, 2, 5]]
+Running Hit Ratio: 29/37 = 0.7838
+
+FID: convex.naresh:40 | GT: bar | Pred: {'line chart': 0.1, 'scatter plot': 0.6, 'bar chart': 0.1, 'box plot': 0.2}
+Current Confusion Matrix: [[12, 2, 0, 1], [1, 3, 2, 1], [0, 4, 2, 1], [0, 2, 2, 5]]
+Running Hit Ratio: 29/38 = 0.7632
+
+FID: onilpereyra:35450 | GT: scatter | Pred: {'line chart': 0.3, 'scatter plot': 0.5, 'bar chart': 0.15, 'box plot': 0.05}
+Current Confusion Matrix: [[12, 2, 0, 1], [1, 4, 2, 1], [0, 4, 2, 1], [0, 2, 2, 5]]
+Running Hit Ratio: 30/39 = 0.7692
+
+FID: kunal703:18 | GT: box | Pred: {'line chart': 0.2, 'scatter plot': 0.7, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[12, 2, 0, 1], [1, 4, 2, 1], [0, 4, 2, 1], [0, 3, 2, 5]]
+Running Hit Ratio: 30/40 = 0.7500
+
+FID: onilpereyra:16749 | GT: scatter | Pred: {'line chart': 0.1, 'scatter plot': 0.2, 'bar chart': 0.6, 'box plot': 0.1}
+Current Confusion Matrix: [[12, 2, 0, 1], [1, 4, 3, 1], [0, 4, 2, 1], [0, 3, 2, 5]]
+Running Hit Ratio: 31/41 = 0.7561
+
+FID: adnabu.com:60662 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.0}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 1], [0, 4, 2, 1], [0, 3, 2, 5]]
+Running Hit Ratio: 32/42 = 0.7619
+
+FID: shsajidn:57 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.3, 'bar chart': 0.05, 'box plot': 0.6}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 1], [0, 4, 2, 1], [0, 3, 2, 6]]
+Running Hit Ratio: 33/43 = 0.7674
+
+FID: rebsgroup:31416 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.7, 'box plot': 0.2}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 1], [0, 4, 3, 1], [0, 3, 2, 6]]
+Running Hit Ratio: 34/44 = 0.7727
+
+FID: mscandizzo:465 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.7}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 1], [0, 4, 3, 1], [0, 3, 2, 7]]
+Running Hit Ratio: 35/45 = 0.7778
+
+FID: rofeleb:27227 | GT: bar | Pred: {'line chart': 0.1, 'scatter plot': 0.6, 'bar chart': 0.1, 'box plot': 0.2}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 1], [0, 5, 3, 1], [0, 3, 2, 7]]
+Running Hit Ratio: 35/46 = 0.7609
+
+FID: gamecircus:20006 | GT: box | Pred: {'line chart': 0.1, 'scatter plot': 0.1, 'bar chart': 0.1, 'box plot': 0.7}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 1], [0, 5, 3, 1], [0, 3, 2, 8]]
+Running Hit Ratio: 36/47 = 0.7660
+
+FID: gamecircus:92682 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.35, 'bar chart': 0.05, 'box plot': 0.55}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 1], [0, 5, 3, 1], [0, 3, 2, 9]]
+Running Hit Ratio: 37/48 = 0.7708
+
+FID: daniellewis:4 | GT: bar | Pred: {'line chart': 0.1, 'scatter plot': 0.65, 'bar chart': 0.05, 'box plot': 0.2}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 1], [0, 6, 3, 1], [0, 3, 2, 9]]
+Running Hit Ratio: 37/49 = 0.7551
+
+FID: shlomozippel:42 | GT: scatter | Pred: {'line chart': 0.0, 'scatter plot': 0.1, 'bar chart': 0.1, 'box plot': 0.8}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 2], [0, 6, 3, 1], [0, 3, 2, 9]]
+Running Hit Ratio: 37/50 = 0.7400
+
+FID: dthyresson:2562 | GT: bar | Pred: {'line chart': 0.1, 'scatter plot': 0.05, 'bar chart': 0.75, 'box plot': 0.1}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 2], [0, 6, 4, 1], [0, 3, 2, 9]]
+Running Hit Ratio: 38/51 = 0.7451
+
+FID: leesum:3 | GT: box | Pred: {'line chart': 0.1, 'scatter plot': 0.6, 'bar chart': 0.1, 'box plot': 0.2}
+Current Confusion Matrix: [[13, 2, 0, 1], [1, 4, 3, 2], [0, 6, 4, 1], [0, 4, 2, 9]]
+Running Hit Ratio: 39/52 = 0.7500
+
+FID: LevFeofanov:68 | GT: scatter | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[13, 2, 0, 1], [2, 4, 3, 2], [0, 6, 4, 1], [0, 4, 2, 9]]
+Running Hit Ratio: 40/53 = 0.7547
+
+FID: t.chung:12 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.3, 'bar chart': 0.05, 'box plot': 0.6}
+Current Confusion Matrix: [[13, 2, 0, 1], [2, 4, 3, 2], [0, 6, 4, 1], [0, 4, 2, 10]]
+Running Hit Ratio: 41/54 = 0.7593
+
+FID: Sarah98:48 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.8, 'box plot': 0.1}
+Current Confusion Matrix: [[13, 2, 0, 1], [2, 4, 3, 2], [0, 6, 5, 1], [0, 4, 2, 10]]
+Running Hit Ratio: 42/55 = 0.7636
+
+FID: amper:11400 | GT: scatter | Pred: {'line chart': 0.3, 'scatter plot': 0.5, 'bar chart': 0.1, 'box plot': 0.1}
+Current Confusion Matrix: [[13, 2, 0, 1], [2, 5, 3, 2], [0, 6, 5, 1], [0, 4, 2, 10]]
+Running Hit Ratio: 43/56 = 0.7679
+
+FID: PythonAPI:2979 | GT: box | Pred: {'line chart': 0.1, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.6}
+Current Confusion Matrix: [[13, 2, 0, 1], [2, 5, 3, 2], [0, 6, 5, 1], [0, 4, 2, 11]]
+Running Hit Ratio: 44/57 = 0.7719
+
+FID: gamecircus:55484 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.1, 'box plot': 0.8}
+Current Confusion Matrix: [[13, 2, 0, 1], [2, 5, 3, 2], [0, 6, 5, 1], [0, 4, 2, 12]]
+Running Hit Ratio: 45/58 = 0.7759
+
+FID: Emagnuson:2038 | GT: scatter | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[13, 2, 0, 1], [3, 5, 3, 2], [0, 6, 5, 1], [0, 4, 2, 12]]
+Running Hit Ratio: 46/59 = 0.7797
+
+FID: adnabu.com:386395 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.0}
+Current Confusion Matrix: [[14, 2, 0, 1], [3, 5, 3, 2], [0, 6, 5, 1], [0, 4, 2, 12]]
+Running Hit Ratio: 47/60 = 0.7833
+
+FID: gamecircus:163228 | GT: box | Pred: {'line chart': 0.1, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.6}
+Current Confusion Matrix: [[14, 2, 0, 1], [3, 5, 3, 2], [0, 6, 5, 1], [0, 4, 2, 13]]
+Running Hit Ratio: 48/61 = 0.7869
+
+FID: northbeach:11336 | GT: bar | Pred: {'line chart': 0.6, 'scatter plot': 0.1, 'bar chart': 0.3, 'box plot': 0.0}
+Current Confusion Matrix: [[14, 2, 0, 1], [3, 5, 3, 2], [1, 6, 5, 1], [0, 4, 2, 13]]
+Running Hit Ratio: 49/62 = 0.7903
+
+FID: GangstrCJ:41 | GT: scatter | Pred: {'line chart': 0.6, 'scatter plot': 0.3, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[14, 2, 0, 1], [4, 5, 3, 2], [1, 6, 5, 1], [0, 4, 2, 13]]
+Running Hit Ratio: 50/63 = 0.7937
+
+FID: thecarena:1838 | GT: scatter | Pred: {'line chart': 0.1, 'scatter plot': 0.5, 'bar chart': 0.0, 'box plot': 0.4}
+Current Confusion Matrix: [[14, 2, 0, 1], [4, 6, 3, 2], [1, 6, 5, 1], [0, 4, 2, 13]]
+Running Hit Ratio: 51/64 = 0.7969
+
+FID: adnabu.com:109802 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[15, 2, 0, 1], [4, 6, 3, 2], [1, 6, 5, 1], [0, 4, 2, 13]]
+Running Hit Ratio: 52/65 = 0.8000
+
+FID: rebsgroup:4358 | GT: line | Pred: {'line chart': 0.5, 'scatter plot': 0.3, 'bar chart': 0.15, 'box plot': 0.05}
+Current Confusion Matrix: [[16, 2, 0, 1], [4, 6, 3, 2], [1, 6, 5, 1], [0, 4, 2, 13]]
+Running Hit Ratio: 53/66 = 0.8030
+
+FID: Pdavis2:359 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.1, 'box plot': 0.8}
+Current Confusion Matrix: [[16, 2, 0, 1], [4, 6, 3, 2], [1, 6, 5, 1], [0, 4, 2, 14]]
+Running Hit Ratio: 54/67 = 0.8060
+
+FID: Scochran:20471 | GT: line | Pred: {'line chart': 0.6, 'scatter plot': 0.3, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[17, 2, 0, 1], [4, 6, 3, 2], [1, 6, 5, 1], [0, 4, 2, 14]]
+Running Hit Ratio: 55/68 = 0.8088
+
+FID: abhijitlondhe:22 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.1, 'bar chart': 0.3, 'box plot': 0.55}
+Current Confusion Matrix: [[17, 2, 0, 1], [4, 6, 3, 2], [1, 6, 5, 2], [0, 4, 2, 14]]
+Running Hit Ratio: 56/69 = 0.8116
+
+FID: northbeach:71446 | GT: bar | Pred: {'line chart': 0.2, 'scatter plot': 0.05, 'bar chart': 0.7, 'box plot': 0.05}
+Current Confusion Matrix: [[17, 2, 0, 1], [4, 6, 3, 2], [1, 6, 6, 2], [0, 4, 2, 14]]
+Running Hit Ratio: 57/70 = 0.8143
+
+FID: adnabu.com:260941 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.0}
+Current Confusion Matrix: [[18, 2, 0, 1], [4, 6, 3, 2], [1, 6, 6, 2], [0, 4, 2, 14]]
+Running Hit Ratio: 58/71 = 0.8169
+
+FID: jessro95:45 | GT: box | Pred: {'line chart': 0.0, 'scatter plot': 0.1, 'bar chart': 0.7, 'box plot': 0.2}
+Current Confusion Matrix: [[18, 2, 0, 1], [4, 6, 3, 2], [1, 6, 6, 2], [0, 4, 3, 14]]
+Running Hit Ratio: 59/72 = 0.8194
+
+FID: rebsgroup:34784 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.8, 'box plot': 0.1}
+Current Confusion Matrix: [[18, 2, 0, 1], [4, 6, 3, 2], [1, 6, 7, 2], [0, 4, 3, 14]]
+Running Hit Ratio: 60/73 = 0.8219
+
+FID: vihang:0 | GT: scatter | Pred: {'line chart': 0.2, 'scatter plot': 0.05, 'bar chart': 0.7, 'box plot': 0.05}
+Current Confusion Matrix: [[18, 2, 0, 1], [4, 6, 4, 2], [1, 6, 7, 2], [0, 4, 3, 14]]
+Running Hit Ratio: 60/74 = 0.8108
+
+FID: northbeach:36116 | GT: bar | Pred: {'line chart': 0.1, 'scatter plot': 0.1, 'bar chart': 0.8, 'box plot': 0.0}
+Current Confusion Matrix: [[18, 2, 0, 1], [4, 6, 4, 2], [1, 6, 8, 2], [0, 4, 3, 14]]
+Running Hit Ratio: 61/75 = 0.8133
+
+FID: CassK:2 | GT: box | Pred: {'line chart': 0.1, 'scatter plot': 0.7, 'bar chart': 0.0, 'box plot': 0.2}
+Current Confusion Matrix: [[18, 2, 0, 1], [4, 6, 4, 2], [1, 6, 8, 2], [0, 5, 3, 14]]
+Running Hit Ratio: 62/76 = 0.8158
+
+FID: Fajwel:4602 | GT: line | Pred: {'line chart': 0.05, 'scatter plot': 0.15, 'bar chart': 0.05, 'box plot': 0.75}
+Current Confusion Matrix: [[18, 2, 0, 2], [4, 6, 4, 2], [1, 6, 8, 2], [0, 5, 3, 14]]
+Running Hit Ratio: 62/77 = 0.8052
+
+FID: crappy_account:1710 | GT: scatter | Pred: {'line chart': 0.15, 'scatter plot': 0.75, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[18, 2, 0, 2], [4, 7, 4, 2], [1, 6, 8, 2], [0, 5, 3, 14]]
+Running Hit Ratio: 63/78 = 0.8077
+
+FID: simon.adebola:60 | GT: scatter | Pred: {'line chart': 0.0, 'scatter plot': 0.1, 'bar chart': 0.1, 'box plot': 0.8}
+Current Confusion Matrix: [[18, 2, 0, 2], [4, 7, 4, 3], [1, 6, 8, 2], [0, 5, 3, 14]]
+Running Hit Ratio: 63/79 = 0.7975
+
+FID: ryabina_scout:42 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.25, 'bar chart': 0.0, 'box plot': 0.7}
+Current Confusion Matrix: [[18, 2, 0, 2], [4, 7, 4, 3], [1, 6, 8, 3], [0, 5, 3, 14]]
+Running Hit Ratio: 63/80 = 0.7875
+
+FID: gamecircus:55988 | GT: box | Pred: {'line chart': 0.0, 'scatter plot': 0.0, 'bar chart': 0.1, 'box plot': 0.9}
+Current Confusion Matrix: [[18, 2, 0, 2], [4, 7, 4, 3], [1, 6, 8, 3], [0, 5, 3, 15]]
+Running Hit Ratio: 64/81 = 0.7901
+
+FID: pablo.cerdeira:2012 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.25, 'bar chart': 0.1, 'box plot': 0.6}
+Current Confusion Matrix: [[18, 2, 0, 2], [4, 7, 4, 3], [1, 6, 8, 4], [0, 5, 3, 15]]
+Running Hit Ratio: 64/82 = 0.7805
+
+FID: mszym:39 | GT: scatter | Pred: {'line chart': 0.05, 'scatter plot': 0.7, 'bar chart': 0.05, 'box plot': 0.2}
+Current Confusion Matrix: [[18, 2, 0, 2], [4, 8, 4, 3], [1, 6, 8, 4], [0, 5, 3, 15]]
+Running Hit Ratio: 65/83 = 0.7831
+
+FID: onilpereyra:20780 | GT: scatter | Pred: {'line chart': 0.05, 'scatter plot': 0.25, 'bar chart': 0.1, 'box plot': 0.6}
+Current Confusion Matrix: [[18, 2, 0, 2], [4, 8, 4, 4], [1, 6, 8, 4], [0, 5, 3, 15]]
+Running Hit Ratio: 66/84 = 0.7857
+
+FID: tuli.ku09:5 | GT: line | Pred: {'line chart': 0.35, 'scatter plot': 0.45, 'bar chart': 0.05, 'box plot': 0.15}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 8, 4, 4], [1, 6, 8, 4], [0, 5, 3, 15]]
+Running Hit Ratio: 67/85 = 0.7882
+
+FID: SarahRauber:3 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.25, 'bar chart': 0.05, 'box plot': 0.65}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 8, 4, 4], [1, 6, 8, 4], [0, 5, 3, 16]]
+Running Hit Ratio: 68/86 = 0.7907
+
+FID: briandiaz:19 | GT: scatter | Pred: {'line chart': 0.15, 'scatter plot': 0.05, 'bar chart': 0.7, 'box plot': 0.1}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 8, 5, 4], [1, 6, 8, 4], [0, 5, 3, 16]]
+Running Hit Ratio: 68/87 = 0.7816
+
+FID: onilpereyra:25045 | GT: scatter | Pred: {'line chart': 0.3, 'scatter plot': 0.5, 'bar chart': 0.15, 'box plot': 0.05}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 9, 5, 4], [1, 6, 8, 4], [0, 5, 3, 16]]
+Running Hit Ratio: 69/88 = 0.7841
+
+FID: FelipeIbanez:110 | GT: bar | Pred: {'line chart': 0.15, 'scatter plot': 0.05, 'bar chart': 0.7, 'box plot': 0.1}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 9, 5, 4], [1, 6, 9, 4], [0, 5, 3, 16]]
+Running Hit Ratio: 70/89 = 0.7865
+
+FID: northbeach:54484 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.7, 'box plot': 0.2}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 9, 5, 4], [1, 6, 10, 4], [0, 5, 3, 16]]
+Running Hit Ratio: 71/90 = 0.7889
+
+FID: ian-ignite:46 | GT: bar | Pred: {'line chart': 0.0, 'scatter plot': 0.0, 'bar chart': 1.0, 'box plot': 0.0}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 9, 5, 4], [1, 6, 11, 4], [0, 5, 3, 16]]
+Running Hit Ratio: 72/91 = 0.7912
+
+FID: matiya:3 | GT: bar | Pred: {'line chart': 0.0, 'scatter plot': 0.0, 'bar chart': 1.0, 'box plot': 0.0}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 9, 5, 4], [1, 6, 12, 4], [0, 5, 3, 16]]
+Running Hit Ratio: 73/92 = 0.7935
+
+FID: audioembers:13950 | GT: scatter | Pred: {'line chart': 0.1, 'scatter plot': 0.7, 'bar chart': 0.05, 'box plot': 0.15}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 10, 5, 4], [1, 6, 12, 4], [0, 5, 3, 16]]
+Running Hit Ratio: 74/93 = 0.7957
+
+FID: tomasheva_e_d:29 | GT: bar | Pred: {'line chart': 0.1, 'scatter plot': 0.05, 'bar chart': 0.8, 'box plot': 0.05}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 10, 5, 4], [1, 6, 13, 4], [0, 5, 3, 16]]
+Running Hit Ratio: 75/94 = 0.7979
+
+FID: simontrill:2005 | GT: bar | Pred: {'line chart': 0.05, 'scatter plot': 0.1, 'bar chart': 0.05, 'box plot': 0.8}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 10, 5, 4], [1, 6, 13, 5], [0, 5, 3, 16]]
+Running Hit Ratio: 75/95 = 0.7895
+
+FID: audioembers:11516 | GT: scatter | Pred: {'line chart': 0.3, 'scatter plot': 0.6, 'bar chart': 0.0, 'box plot': 0.1}
+Current Confusion Matrix: [[18, 3, 0, 2], [4, 11, 5, 4], [1, 6, 13, 5], [0, 5, 3, 16]]
+Running Hit Ratio: 76/96 = 0.7917
+
+FID: argoneus:179 | GT: scatter | Pred: {'line chart': 0.5, 'scatter plot': 0.4, 'bar chart': 0.05, 'box plot': 0.05}
+Current Confusion Matrix: [[18, 3, 0, 2], [5, 11, 5, 4], [1, 6, 13, 5], [0, 5, 3, 16]]
+Running Hit Ratio: 77/97 = 0.7938
+
+FID: ayuan:3 | GT: line | Pred: {'line chart': 0.2, 'scatter plot': 0.6, 'bar chart': 0.0, 'box plot': 0.2}
+Current Confusion Matrix: [[18, 4, 0, 2], [5, 11, 5, 4], [1, 6, 13, 5], [0, 5, 3, 16]]
+Running Hit Ratio: 77/98 = 0.7857
+
+FID: gamecircus:38870 | GT: box | Pred: {'line chart': 0.05, 'scatter plot': 0.05, 'bar chart': 0.9, 'box plot': 0.0}
+Current Confusion Matrix: [[18, 4, 0, 2], [5, 11, 5, 4], [1, 6, 13, 5], [0, 5, 4, 16]]
+Running Hit Ratio: 77/99 = 0.7778
+
+FID: adnabu.com:453505 | GT: line | Pred: {'line chart': 0.7, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.0}
+Current Confusion Matrix: [[19, 4, 0, 2], [5, 11, 5, 4], [1, 6, 13, 5], [0, 5, 4, 16]]
+Running Hit Ratio: 78/100 = 0.7800
+

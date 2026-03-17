@@ -1,0 +1,44 @@
+
+==Stage 1, iter:1==
+number of prompts: 55
+100%|█████████████████████████████████████████████████████████████████████████| 3/3 [02:55<00:00, 58.64s/it] 
+
+==Stage 2, iter:1==
+0it [00:00, ?it/s]JSON 解析严重失败: Expecting value: line 1 column 1 (char 0)，使用默认值兜底。
+FID: brnvg:3799 | GT: box plot | Pred: {'line chart': 0.25, 'scatter plot': 0.25, 'bar chart': 0.25, 'box plot': 0.25}
+save done!
+==Stage 1, iter:2==
+number of prompts: 54
+100%|█████████████████████████████████████████████████████████████████████████| 3/3 [04:10<00:00, 83.50s/it] 
+
+==Stage 2, iter:2==
+0it [00:00, ?it/s]JSON 解析严重失败: Expecting value: line 1 column 1 (char 0)，使用默认值兜底。
+FID: brnvg:3799 | GT: box plot | Pred: {'line chart': 0.25, 'scatter plot': 0.25, 'bar chart': 0.25, 'box plot': 0.25}
+save done!
+==Stage 1, iter:3==
+number of prompts: 52
+100%|█████████████████████████████████████████████████████████████████████████| 3/3 [02:21<00:00, 47.31s/it] 
+
+==Stage 2, iter:3==
+0it [00:00, ?it/s]JSON 解析严重失败: Expecting value: line 1 column 1 (char 0)，使用默认值兜底。
+FID: brnvg:3799 | GT: box plot | Pred: {'line chart': 0.25, 'scatter plot': 0.25, 'bar chart': 0.25, 'box plot': 0.25}
+save done!
+==Stage 1, iter:4==
+number of prompts: 50
+100%|████████████████████████████████████████████████████████████████████████| 3/3 [06:43<00:00, 134.66s/it] 
+
+==Stage 2, iter:4==
+0it [00:00, ?it/s]FID: brnvg:3799 | GT: box plot | Pred: {'line chart': 0.1, 'scatter plot': 0.2, 'bar chart': 0.2, 'box plot': 0.5}
+save done!
+==Stage 1, iter:5==
+number of prompts: 2
+100%|████████████████████████████████████████████████████████████████████████| 1/1 [01:48<00:00, 108.54s/it] 
+
+==Stage 2, iter:5==
+0it [00:00, ?it/s]FID: rsaa:3 | GT: box plot | Pred: {'line chart': 0.1, 'scatter plot': 0.2, 'bar chart': 0.1, 'box plot': 0.6}
+save done!
+FID: sharma.uditt:5025 | GT: scatter plot | Pred: {'line chart': 0.3, 'scatter plot': 0.6, 'bar chart': 0.0, 'box plot': 0.1}
+save done!
+2it [00:00, 33.49it/s]
+
+==Stage 1, iter:6==
